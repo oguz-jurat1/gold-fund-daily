@@ -24,7 +24,14 @@
       "tier": 2,
       "up_tier": 3,
       "dir": "up"
+    },
+    {
+      "date": "2026-12-03 22:19",
+      "price": 801.63,
+      "tier": 0,
+      "up_tier": 5,
+      "dir": "up"
     }
   ],
-  "max_up_tier": 3
+  "max_up_tier": 5
 }
