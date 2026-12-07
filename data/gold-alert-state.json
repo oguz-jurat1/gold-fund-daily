@@ -31,7 +31,14 @@
       "tier": 0,
       "up_tier": 5,
       "dir": "up"
+    },
+    {
+      "date": "2026-12-07 09:05",
+      "price": 813.51,
+      "tier": 0,
+      "up_tier": 6,
+      "dir": "up"
     }
   ],
-  "max_up_tier": 5
+  "max_up_tier": 6
 }
